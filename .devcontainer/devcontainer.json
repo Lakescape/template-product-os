@@ -1,0 +1,28 @@
+{
+  "name": "Product OS",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "yzhang.markdown-all-in-one",
+        "davidanson.vscode-markdownlint",
+        "github.copilot"
+      ],
+      "settings": {
+        "[markdown]": {
+          "editor.wordWrap": "on",
+          "editor.quickSuggestions": {
+            "comments": "off",
+            "strings": "off",
+            "other": "off"
+          }
+        },
+        "files.exclude": {
+          "**/.git": true
+        }
+      }
+    }
+  },
+  "postCreateCommand": "echo '✅ Product OS is ready. Open SETUP.md to initialise your context files.'"
+}
+

@@ -1,5 +1,7 @@
 # Your Product OS Template
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Lakescape/template-product-os)
+
 This is a blank template to build your own Product OS. It includes all the templates and frameworks you need—you just add your company context.
 
 ## What's Included
@@ -18,9 +20,18 @@ This is a blank template to build your own Product OS. It includes all the templ
 
 ## Quick Start
 
-### 1. Clone this repo
+### Option A: Open in the cloud (recommended)
+
+Click the badge above or navigate to:
+```
+https://codespaces.new/Lakescape/template-product-os
+```
+
+GitHub Codespaces launches a ready-to-use cloud environment with all recommended extensions pre-installed. No local setup required.
+
+### Option B: Clone locally
 ```bash
-git clone https://github.com/carlvellotti/template-product-os.git
+git clone https://github.com/Lakescape/template-product-os.git
 cd template-product-os
 ```
 
